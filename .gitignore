@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Data (too big for GitHub, downloaded from Kaggle)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets
+.env
