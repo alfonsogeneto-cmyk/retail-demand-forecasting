@@ -1,11 +1,11 @@
 {
   "params": {
-    "learning_rate": 0.19939158082815978,
-    "num_leaves": 243,
-    "min_child_samples": 418,
-    "feature_fraction": 0.608438806356806
+    "learning_rate": 0.15290451310491035,
+    "num_leaves": 154,
+    "min_child_samples": 60,
+    "feature_fraction": 0.5662686290113772
   },
-  "n_estimators": 44,
+  "n_estimators": 104,
   "features": [
     "item_id",
     "dept_id",
