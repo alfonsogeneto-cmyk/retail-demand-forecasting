@@ -1,0 +1,30 @@
+{
+  "params": {
+    "learning_rate": 0.19939158082815978,
+    "num_leaves": 243,
+    "min_child_samples": 418,
+    "feature_fraction": 0.608438806356806
+  },
+  "n_estimators": 44,
+  "features": [
+    "item_id",
+    "dept_id",
+    "wday",
+    "month",
+    "year",
+    "event_name_1",
+    "event_type_1",
+    "event_name_2",
+    "event_type_2",
+    "snap_CA",
+    "is_christmas",
+    "sell_price",
+    "discount_pct",
+    "price_change_pct",
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "rolling_mean_7",
+    "rolling_mean_28"
+  ]
+}
